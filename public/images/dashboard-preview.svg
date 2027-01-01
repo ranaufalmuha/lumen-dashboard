@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Lumen dashboard preview">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="24" y="24" width="1152" height="582" rx="20" fill="#121212" stroke="#262626"/>
+  <!-- sidebar -->
+  <rect x="24" y="24" width="220" height="582" rx="20" fill="#0d0d0d"/>
+  <rect x="212" y="24" width="32" height="582" fill="#0d0d0d"/>
+  <line x1="244" y1="24" x2="244" y2="606" stroke="#262626"/>
+  <rect x="52" y="52" width="28" height="28" rx="8" fill="#facc15"/>
+  <circle cx="66" cy="66" r="5" fill="none" stroke="#1a1400" stroke-width="2.4"/>
+  <rect x="92" y="58" width="72" height="14" rx="7" fill="#fafafa"/>
+  <g fill="#1a1a1a">
+    <rect x="44" y="116" width="180" height="36" rx="10"/>
+    <rect x="44" y="160" width="180" height="36" rx="10" fill="none"/>
+    <rect x="44" y="204" width="180" height="36" rx="10" fill="none"/>
+    <rect x="44" y="248" width="180" height="36" rx="10" fill="none"/>
+    <rect x="44" y="292" width="180" height="36" rx="10" fill="none"/>
+  </g>
+  <rect x="56" y="128" width="14" height="14" rx="4" fill="#facc15"/>
+  <g fill="#404040">
+    <rect x="80" y="129" width="88" height="10" rx="5"/>
+    <rect x="58" y="173" width="14" height="12" rx="4"/>
+    <rect x="80" y="173" width="72" height="10" rx="5"/>
+    <rect x="58" y="217" width="14" height="12" rx="4"/>
+    <rect x="80" y="217" width="96" height="10" rx="5"/>
+    <rect x="58" y="261" width="14" height="12" rx="4"/>
+    <rect x="80" y="261" width="64" height="10" rx="5"/>
+    <rect x="58" y="305" width="14" height="12" rx="4"/>
+    <rect x="80" y="305" width="84" height="10" rx="5"/>
+  </g>
+  <!-- header -->
+  <rect x="244" y="24" width="932" height="68" fill="#0a0a0a"/>
+  <line x1="244" y1="92" x2="1176" y2="92" stroke="#262626"/>
+  <rect x="276" y="48" width="120" height="12" rx="6" fill="#404040"/>
+  <rect x="984" y="42" width="120" height="32" rx="10" fill="#121212" stroke="#262626"/>
+  <circle cx="1090" cy="58" r="12" fill="#1a1a1a" stroke="#262626"/>
+  <circle cx="1132" cy="58" r="12" fill="#1a1a1a" stroke="#262626"/>
+  <!-- KPIs -->
+  <g>
+    <rect x="284" y="122" width="205" height="112" rx="14" fill="#161616" stroke="#262626"/>
+    <rect x="501" y="122" width="205" height="112" rx="14" fill="#161616" stroke="#262626"/>
+    <rect x="718" y="122" width="205" height="112" rx="14" fill="#161616" stroke="#262626"/>
+    <rect x="935" y="122" width="205" height="112" rx="14" fill="#161616" stroke="#262626"/>
+    <g fill="#525252">
+      <rect x="304" y="142" width="80" height="10" rx="5"/>
+      <rect x="521" y="142" width="90" height="10" rx="5"/>
+      <rect x="738" y="142" width="70" height="10" rx="5"/>
+      <rect x="955" y="142" width="84" height="10" rx="5"/>
+    </g>
+    <g fill="#fafafa">
+      <rect x="304" y="168" width="118" height="24" rx="6"/>
+      <rect x="521" y="168" width="96" height="24" rx="6"/>
+      <rect x="738" y="168" width="88" height="24" rx="6"/>
+      <rect x="955" y="168" width="104" height="24" rx="6"/>
+    </g>
+    <g fill="#facc15">
+      <rect x="304" y="202" width="44" height="10" rx="5"/>
+      <rect x="521" y="202" width="38" height="10" rx="5"/>
+      <rect x="738" y="202" width="46" height="10" rx="5"/>
+      <rect x="955" y="202" width="40" height="10" rx="5"/>
+    </g>
+  </g>
+  <!-- chart card -->
+  <rect x="284" y="250" width="546" height="332" rx="14" fill="#161616" stroke="#262626"/>
+  <rect x="308" y="272" width="128" height="12" rx="6" fill="#fafafa"/>
+  <rect x="308" y="292" width="180" height="8" rx="4" fill="#525252"/>
+  <g stroke="#262626">
+    <line x1="336" y1="356" x2="806" y2="356"/>
+    <line x1="336" y1="414" x2="806" y2="414"/>
+    <line x1="336" y1="472" x2="806" y2="472"/>
+    <line x1="336" y1="530" x2="806" y2="530"/>
+  </g>
+  <path d="M336 512 L390 498 L444 504 L498 470 L552 464 L606 444 L660 450 L714 420 L768 404 L806 386 L806 530 L336 530 Z" fill="#facc15" fill-opacity="0.14"/>
+  <path d="M336 512 L390 498 L444 504 L498 470 L552 464 L606 444 L660 450 L714 420 L768 404 L806 386" fill="none" stroke="#facc15" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M336 516 L390 506 L444 510 L498 494 L552 486 L606 478 L660 474 L714 462 L768 452 L806 444" fill="none" stroke="#737373" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- side card -->
+  <rect x="846" y="250" width="294" height="332" rx="14" fill="#161616" stroke="#262626"/>
+  <rect x="870" y="272" width="100" height="12" rx="6" fill="#fafafa"/>
+  <g transform="translate(935 380)">
+    <circle cx="58" cy="58" r="52" fill="none" stroke="#1f1f1f" stroke-width="16"/>
+    <circle cx="58" cy="58" r="52" fill="none" stroke="#facc15" stroke-width="16" stroke-dasharray="150 327" transform="rotate(-90 58 58)"/>
+    <circle cx="58" cy="58" r="52" fill="none" stroke="#a3a3a3" stroke-width="16" stroke-dasharray="90 327" stroke-dashoffset="-150" transform="rotate(-90 58 58)"/>
+    <circle cx="58" cy="58" r="52" fill="none" stroke="#404040" stroke-width="16" stroke-dasharray="60 327" stroke-dashoffset="-240" transform="rotate(-90 58 58)"/>
+  </g>
+  <g fill="#404040">
+    <rect x="870" y="524" width="14" height="10" rx="5"/>
+    <rect x="892" y="524" width="82" height="10" rx="5"/>
+    <rect x="1010" y="524" width="36" height="10" rx="5"/>
+    <rect x="870" y="548" width="14" height="10" rx="5"/>
+    <rect x="892" y="548" width="64" height="10" rx="5"/>
+    <rect x="1010" y="548" width="36" height="10" rx="5"/>
+  </g>
+</svg>
